@@ -1,0 +1,10 @@
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
+<div class="topbar">
+  <div class="brand">DBASGN · Authors &amp; Books</div>
+  <nav class="nav">
+    <a href="${pageContext.request.contextPath}/catalog" class="${navCatalog}">Catalog (join)</a>
+    <a href="${pageContext.request.contextPath}/authors" class="${navAuthors}">Authors</a>
+    <a href="${pageContext.request.contextPath}/books" class="${navBooks}">Books</a>
+  </nav>
+</div>
